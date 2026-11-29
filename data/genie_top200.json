@@ -3,17 +3,8 @@
   "chart": "TOP200",
   "source": "Genie",
   "artist": "FLARE U (플레어 유)",
-  "updated_at": "2026-11-29T08:00:00+09:00",
+  "updated_at": "2026-11-29T14:00:00+09:00",
   "snapshots": [
-    {
-      "snapshot_time": "2026-08-31T13:00:00+09:00",
-      "date": "2026-08-31",
-      "hour": 13,
-      "platform": "Genie",
-      "chart": "TOP200",
-      "source": "Genie",
-      "songs": []
-    },
     {
       "snapshot_time": "2026-08-31T20:00:00+09:00",
       "date": "2026-08-31",
@@ -3909,6 +3900,15 @@
       "snapshot_time": "2026-11-29T08:00:00+09:00",
       "date": "2026-11-29",
       "hour": 8,
+      "platform": "Genie",
+      "chart": "TOP200",
+      "source": "Genie",
+      "songs": []
+    },
+    {
+      "snapshot_time": "2026-11-29T14:00:00+09:00",
+      "date": "2026-11-29",
+      "hour": 14,
       "platform": "Genie",
       "chart": "TOP200",
       "source": "Genie",
