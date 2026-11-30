@@ -3,26 +3,8 @@
   "chart": "Domestic",
   "source": "VIBE API",
   "artist": "FLARE U (플레어 유)",
-  "updated_at": "2026-11-30T12:00:00+09:00",
+  "updated_at": "2026-12-01T00:00:00+09:00",
   "snapshots": [
-    {
-      "snapshot_time": "2026-09-01T18:00:00+09:00",
-      "date": "2026-09-01",
-      "hour": 18,
-      "platform": "VIBE",
-      "chart": "Domestic",
-      "source": "VIBE API",
-      "songs": []
-    },
-    {
-      "snapshot_time": "2026-09-01T23:00:00+09:00",
-      "date": "2026-09-01",
-      "hour": 23,
-      "platform": "VIBE",
-      "chart": "Domestic",
-      "source": "VIBE API",
-      "songs": []
-    },
     {
       "snapshot_time": "2026-09-02T03:00:00+09:00",
       "date": "2026-09-02",
@@ -4806,6 +4788,15 @@
       "snapshot_time": "2026-11-30T12:00:00+09:00",
       "date": "2026-11-30",
       "hour": 12,
+      "platform": "VIBE",
+      "chart": "Domestic",
+      "source": "VIBE API",
+      "songs": []
+    },
+    {
+      "snapshot_time": "2026-12-01T00:00:00+09:00",
+      "date": "2026-12-01",
+      "hour": 0,
       "platform": "VIBE",
       "chart": "Domestic",
       "source": "VIBE API",
