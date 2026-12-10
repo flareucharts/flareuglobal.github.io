@@ -3,44 +3,8 @@
   "chart": "HOT100 (100 Days)",
   "source": "Guysome",
   "artist": "FLARE U (플레어 유)",
-  "updated_at": "2026-12-09T23:00:00+09:00",
+  "updated_at": "2026-12-10T14:00:00+09:00",
   "snapshots": [
-    {
-      "snapshot_time": "2026-09-11T03:00:00+09:00",
-      "date": "2026-09-11",
-      "hour": 3,
-      "platform": "Melon",
-      "chart": "HOT100 (100 Days)",
-      "source": "Melon",
-      "songs": []
-    },
-    {
-      "snapshot_time": "2026-09-11T06:00:00+09:00",
-      "date": "2026-09-11",
-      "hour": 6,
-      "platform": "Melon",
-      "chart": "HOT100 (100 Days)",
-      "source": "Melon",
-      "songs": []
-    },
-    {
-      "snapshot_time": "2026-09-11T08:00:00+09:00",
-      "date": "2026-09-11",
-      "hour": 8,
-      "platform": "Melon",
-      "chart": "HOT100 (100 Days)",
-      "source": "Melon",
-      "songs": []
-    },
-    {
-      "snapshot_time": "2026-09-11T12:00:00+09:00",
-      "date": "2026-09-11",
-      "hour": 12,
-      "platform": "Melon",
-      "chart": "HOT100 (100 Days)",
-      "source": "Melon",
-      "songs": []
-    },
     {
       "snapshot_time": "2026-09-11T17:00:00+09:00",
       "date": "2026-09-11",
@@ -3429,6 +3393,15 @@
       "snapshot_time": "2026-12-09T23:00:00+09:00",
       "date": "2026-12-09",
       "hour": 23,
+      "platform": "Melon",
+      "chart": "HOT100 (100 Days)",
+      "source": "Guysome",
+      "songs": []
+    },
+    {
+      "snapshot_time": "2026-12-10T14:00:00+09:00",
+      "date": "2026-12-10",
+      "hour": 14,
       "platform": "Melon",
       "chart": "HOT100 (100 Days)",
       "source": "Guysome",
